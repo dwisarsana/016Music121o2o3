@@ -1,0 +1,14 @@
+.DS_Store
+.dart_tool/
+.packages
+build/
+.pub-cache/
+.pub/
+*.iml
+*.lock
+android/
+ios/
+linux/
+macos/
+web/
+windows/
